@@ -1,0 +1,1 @@
+{"description":"Universal YouTube titling workflow template for AI agents. Watch first, Rule #1 factual, never publish.","license":"MIT","main":"src/title-check.js","name":"museai-youtube-titling-template","scripts":{"check":"node --check app.js && node --check src/title-check.js && node app.js"},"version":"0.1.0"}
